@@ -1,0 +1,38 @@
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 4px;
+  padding: 5px 10px;
+  transition: all 0.3s ease;
+}
+
+.search-bar.expanded {
+  background: rgba(0, 0, 0, 0.9);
+  border-color: white;
+}
+
+.search-icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-bar input {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 14px;
+  padding: 5px 10px;
+  width: 200px;
+  outline: none;
+}
+
+.search-bar input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
